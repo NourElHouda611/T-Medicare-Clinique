@@ -1,0 +1,1 @@
+<div className="tm-app"><h1>TMedicare</h1></div>
