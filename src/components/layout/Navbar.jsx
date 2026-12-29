@@ -1,4 +1,4 @@
-function Navbar() {
+function Navbar({ isNightShift, onToggleShift, showClock, onToggleClock }) {
   return (
     <header className="tm-navbar">
       <div className="tm-brand">
@@ -14,8 +14,14 @@ function Navbar() {
         <a href="#appointments">Rendez-vous</a>
       </nav>
       <div className="tm-clock-widget">
-        <span>17:04:22</span>
-        <button className="tm-btn-shift">Mode Garde de Nuit</button>
+        {showClock && <span>17:04:22</span>}
+        <button className="tm-btn-shift" onClick={onToggleShift}>
+  {isNightShift ? '☀️ Jour' : '🌙 Nuit'}
+</button>
+
+<button className="tm-btn-shift" onClick={onToggleClock}>
+  {showClock ? 'Masquer Horloge' : 'Afficher Horloge'}
+</button>
       </div>
     </header>
   )

@@ -188,3 +188,8 @@ button { font-family: inherit; }
   .tm-main-grid { grid-template-columns: 1fr; }
   .tm-doctors-grid { grid-template-columns: 1fr; }
 }
+.tm-app {
+  background-color: var(--tm-bg);
+  color: var(--tm-text);
+  min-height: 100vh;
+}
