@@ -11,7 +11,9 @@ function DoctorCard({ doctor, onToggleAvailability }) {
         </div>
       </div>
 
-      <button className="tm-btn-outline">Basculer disponibilité</button>
+            <button onClick={() => onToggleAvailability(doctor.id)}>
+                  Basculer disponibilité
+            </button>
     </article>
   );
 }
