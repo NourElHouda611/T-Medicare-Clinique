@@ -1,6 +1,10 @@
+<<<<<<< HEAD
 import ClinicClock from '../clinic/ClinicClock';
 
 function Navbar({ isNightShift, onToggleShift }) {
+=======
+function Navbar({ isNightShift, onToggleShift, showClock, onToggleClock }) {
+>>>>>>> 0f9dae250d1b8a7707d175d069c90667eec8619c
   return (
     <header className="tm-navbar">
       <div className="tm-brand">
@@ -16,10 +20,21 @@ function Navbar({ isNightShift, onToggleShift }) {
         <a href="#appointments">Rendez-vous</a>
       </nav>
       <div className="tm-clock-widget">
+<<<<<<< HEAD
         <ClinicClock isNightShift={isNightShift} />
         <button className="tm-btn-shift" onClick={onToggleShift}>
           {isNightShift ? 'Mode Jour' : 'Mode Garde de Nuit'}
         </button>
+=======
+        {showClock && <span>17:04:22</span>}
+        <button className="tm-btn-shift" onClick={onToggleShift}>
+  {isNightShift ? '☀️ Jour' : '🌙 Nuit'}
+</button>
+
+<button className="tm-btn-shift" onClick={onToggleClock}>
+  {showClock ? 'Masquer Horloge' : 'Afficher Horloge'}
+</button>
+>>>>>>> 0f9dae250d1b8a7707d175d069c90667eec8619c
       </div>
     </header>
   );
