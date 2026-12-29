@@ -1,7 +1,8 @@
 import Navbar from './components/layout/Navbar'
 import Footer from './components/layout/Footer'
 import ClinicStatusBanner from './components/clinic/ClinicStatusBanner'
-
+import DoctorCard from './components/doctors/DoctorCard';
+import { doctors } from './data/mockData';
 function App() {
   return (
     <div className="tm-app">
@@ -16,6 +17,10 @@ function App() {
           <article className="tm-kpi-card"><span>Patients Orientés</span><strong>14</strong></article>
           <article className="tm-kpi-card"><span>RDV du Jour</span><strong>11</strong></article>
         </section>
+          <div className="tm-doctors-grid">
+            <DoctorCard doctor={doctors[0]} />
+           <DoctorCard doctor={doctors[1]} />
+          </div>
       </div>
 
       <Footer />
