@@ -6,10 +6,11 @@ import WaitingRoomDice from './components/clinic/WaitingRoomDice';
 
 import DoctorCard from './components/doctors/DoctorCard';
 import { doctors } from './data/mockData';
+import ClinicClock from './components/clinic/ClinicClock';
 
 function App() {
   const [patientsOriented, setPatientsOriented] = useState(0);
-
+  const [isNightShift, setIsNightShift] = useState(false);
   const handlePatientOriented = () => {
     setPatientsOriented((prev) => prev + 1);
   };
@@ -17,6 +18,8 @@ function App() {
   return (
     <div className="tm-app">
       <Navbar />
+      
+      
 
       <div className="tm-container">
         <ClinicStatusBanner />
@@ -27,7 +30,6 @@ function App() {
           <article className="tm-kpi-card"><span>Patients Orientés</span><strong>{patientsOriented}</strong></article>
           <article className="tm-kpi-card"><span>RDV du Jour</span><strong>11</strong></article>
         </section>
-
         <WaitingRoomDice onPatientOriented={handlePatientOriented} />
 
         <div className="tm-doctors-grid">
